@@ -1,83 +1,85 @@
+/*No Seletor * estamos dando um reset na moldura do projeto */
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-.cabecalho {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 25px;
-}
-
-.cartao {
-    width: 260px;
-    height: 200px;
-}
-
-.cartao-imagem {
-    width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-.principal {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f2f2;
 }
 
 .cabecalho {
-    background-color: #000000;
-    color: #fff;
-    padding: 15px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+}
+
+.cabecalho-titulo {
+  color: #2c8db7;
+  font-size: 24px;
 }
 
 .cabecalho-link {
-    color: #fff;
-    text-decoration: none;
+  color: #fff;
+  text-decoration: none;
 }
 
-body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    background-color: #f5f2f2;
+.principal {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
 }
 
-footer {
-    background-color: #000000;
-    padding: 15px 25px;
-    color: #fff;
-}
 .cartao-interno {
-    position: relative;
-    transition: transform 0.8s;
-    transform-style: preserve-3d;
+  position: relative;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
 }
 
 .cartao-frente,
 .cartao-verso {
-    position: absolute;
-    border-radius: 12px;
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-    backface-visibility: hidden;
+  position: absolute;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  backface-visibility: hidden;
+}
+
+.cartao {
+  width: 260px;
+  height: 200px;
+}
+
+.cartao-imagem {
+  width: 100%;
+}
+
+.rodape {
+  background-color: #000000;
+  padding: 15px 25px;
+  color: #fff;
 }
 
 .cartao-verso {
-    transform: rotateY(180deg);
+  transform: rotateY(180deg);
 }
 
 .cartao:hover .cartao-interno {
-    transform: rotateY(180deg);
+  transform: rotateY(180deg);
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1160px; /* largura para acomodar 4 cartões */
+  margin: 30px auto;
 }
